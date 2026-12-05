@@ -1,0 +1,174 @@
+{
+  "version": 1,
+  "brief": {
+    "mode": "fixed rule",
+    "rule": "Every promise ties a ribbon between the two people until it is kept.",
+    "format": "Original vertical story",
+    "count": 8
+  },
+  "cards": [
+    {
+      "id": "R01",
+      "title": "One more step",
+      "rule": "Every promise ties a ribbon between the two people until it is kept.",
+      "opening_image": "A red loop snaps around Milo’s wrist when he promises June he’ll walk her home. June doubles back and his sleeve moves.",
+      "personal_stake": "Milo wants an evening at the fair without looking like somebody’s babysitter.",
+      "planted_clue": "Sometimes he can feel June at the other end before he can see her.",
+      "choice": "When the fair lights fail and June disappears in the crowd, he uncovers the wrist he’s spent the whole night hiding and follows the ribbon.",
+      "payoff": "At their front step the ribbon slackens and slips off. June could go inside alone. She reaches back and takes the same hand that hid the ribbon.",
+      "last_spoken_line": "We were home.",
+      "last_frame": "Two bare wrists in the doorway, joined by choice, and a red ribbon on the step.",
+      "cast_ids": [
+        "milo@v1",
+        "june@v1"
+      ],
+      "script_prompt": "Write an original, read-aloud vertical short titled “One more step” for one US-English narrator. Use the exact rule “Every promise ties a ribbon between the two people until it is kept.” Open on this image: A red loop snaps around Milo’s wrist when he promises June he’ll walk her home. June doubles back and his sleeve moves. Make this personal: Milo wants an evening at the fair without looking like somebody’s babysitter. Plant this once before the decision: Sometimes he can feel June at the other end before he can see her. Build to this choice: When the fair lights fail and June disappears in the crowd, he uncovers the wrist he’s spent the whole night hiding and follows the ribbon. Show the payoff: At their front step the ribbon slackens and slips off. June could go inside alone. She reaches back and takes the same hand that hid the ribbon. End the narration with “We were home.” and give the image a beat in silence: Two bare wrists in the doorway, joined by choice, and a red ribbon on the step. Deliver stable line IDs, spoken text, pauses and separately marked visual action. Preserve the selected ending on revision.",
+      "production_note": "Frame the fair in daylight and after lights-out. Animate wrist-bound endpoints and preserve readable contact at the door."
+    },
+    {
+      "id": "R02",
+      "title": "Last in line",
+      "rule": "Every promise ties a ribbon between the two people until it is kept.",
+      "opening_image": "A ribbon crosses a bakery queue from Milo at the front to June saving him a place at the back.",
+      "personal_stake": "Milo has promised to save her the last cinnamon bun, and the seller has one left.",
+      "planted_clue": "June has been pressing her face against the empty icing tray, not eyeing the buns.",
+      "choice": "Milo buys the last bun and hands it over intact, though he hasn’t had breakfast.",
+      "payoff": "The ribbon drops at once. June scrapes off all the icing with her finger, then gives him the entire bun.",
+      "last_spoken_line": "You can have the boring part.",
+      "last_frame": "His half-open mouth and her icing moustache above a bare bun.",
+      "cast_ids": [
+        "milo@v1",
+        "june@v1",
+        "bea@v1"
+      ],
+      "script_prompt": "Write an original, read-aloud vertical short titled “Last in line” for one US-English narrator. Use the exact rule “Every promise ties a ribbon between the two people until it is kept.” Open on this image: A ribbon crosses a bakery queue from Milo at the front to June saving him a place at the back. Make this personal: Milo has promised to save her the last cinnamon bun, and the seller has one left. Plant this once before the decision: June has been pressing her face against the empty icing tray, not eyeing the buns. Build to this choice: Milo buys the last bun and hands it over intact, though he hasn’t had breakfast. Show the payoff: The ribbon drops at once. June scrapes off all the icing with her finger, then gives him the entire bun. End the narration with “You can have the boring part.” and give the image a beat in silence: His half-open mouth and her icing moustache above a bare bun. Deliver stable line IDs, spoken text, pauses and separately marked visual action. Preserve the selected ending on revision.",
+      "production_note": "One queue, a tray and an oversized iced bun. Stage the icing reveal in close-up."
+    },
+    {
+      "id": "R03",
+      "title": "Thirty seconds",
+      "rule": "Every promise ties a ribbon between the two people until it is kept.",
+      "opening_image": "June hits a kitchen timer and a ribbon joins her wrist to Milo’s as he promises a quiet thirty seconds.",
+      "personal_stake": "He needs her to hear what’s been stealing the biscuits. She’s already got the culprit wrong.",
+      "planted_clue": "The biscuit tin lid rocks once whenever the old fridge motor stops.",
+      "choice": "Milo lets June accuse him and puts his hands flat on the table until the timer runs out.",
+      "payoff": "As the ribbon slips, the kitchen goes quiet. June hears the tin clank, opens the cupboard and finds the lid bouncing against the fridge. Milo slides the last biscuit he really did take back into the tin.",
+      "last_spoken_line": "Okay. That one was me.",
+      "last_frame": "One guilty crumb balanced on Milo’s open palm.",
+      "cast_ids": [
+        "milo@v1",
+        "june@v1"
+      ],
+      "script_prompt": "Write an original, read-aloud vertical short titled “Thirty seconds” for one US-English narrator. Use the exact rule “Every promise ties a ribbon between the two people until it is kept.” Open on this image: June hits a kitchen timer and a ribbon joins her wrist to Milo’s as he promises a quiet thirty seconds. Make this personal: He needs her to hear what’s been stealing the biscuits. She’s already got the culprit wrong. Plant this once before the decision: The biscuit tin lid rocks once whenever the old fridge motor stops. Build to this choice: Milo lets June accuse him and puts his hands flat on the table until the timer runs out. Show the payoff: As the ribbon slips, the kitchen goes quiet. June hears the tin clank, opens the cupboard and finds the lid bouncing against the fridge. Milo slides the last biscuit he really did take back into the tin. End the narration with “Okay. That one was me.” and give the image a beat in silence: One guilty crumb balanced on Milo’s open palm. Deliver stable line IDs, spoken text, pauses and separately marked visual action. Preserve the selected ending on revision.",
+      "production_note": "Use the clock hand, tin and fridge motor as clear visual and sound cues."
+    },
+    {
+      "id": "R04",
+      "title": "Walk-on",
+      "rule": "Every promise ties a ribbon between the two people until it is kept.",
+      "opening_image": "From opposite sides of a stage curtain, Milo and June shake on his promise to take the first bow with her.",
+      "personal_stake": "He has a speaking part. She moves scenery and thinks the playbill proves she wasn’t in the play.",
+      "planted_clue": "Her painted cardboard moon always wobbles left before it rises.",
+      "choice": "When the cast lines up to bow, he walks offstage to bow beside her instead.",
+      "payoff": "The ribbon drops behind the curtain. Out front, the audience sees the cardboard moon dip in a deep bow and applauds it.",
+      "last_spoken_line": "The moon got an encore.",
+      "last_frame": "Two pairs of shoes sticking out under a moon that is bowing again.",
+      "cast_ids": [
+        "milo@v1",
+        "june@v1"
+      ],
+      "script_prompt": "Write an original, read-aloud vertical short titled “Walk-on” for one US-English narrator. Use the exact rule “Every promise ties a ribbon between the two people until it is kept.” Open on this image: From opposite sides of a stage curtain, Milo and June shake on his promise to take the first bow with her. Make this personal: He has a speaking part. She moves scenery and thinks the playbill proves she wasn’t in the play. Plant this once before the decision: Her painted cardboard moon always wobbles left before it rises. Build to this choice: When the cast lines up to bow, he walks offstage to bow beside her instead. Show the payoff: The ribbon drops behind the curtain. Out front, the audience sees the cardboard moon dip in a deep bow and applauds it. End the narration with “The moon got an encore.” and give the image a beat in silence: Two pairs of shoes sticking out under a moon that is bowing again. Deliver stable line IDs, spoken text, pauses and separately marked visual action. Preserve the selected ending on revision.",
+      "production_note": "A hinged moon, curtain and two blocking positions sell the reveal."
+    },
+    {
+      "id": "R05",
+      "title": "Two slices",
+      "rule": "Every promise ties a ribbon between the two people until it is kept.",
+      "opening_image": "A ribbon ties Bea’s oven mitt to Milo when he promises to cut June and himself equal slices.",
+      "personal_stake": "June wants the icing rose. Milo wants the biggest corner, and he gets to hold the knife.",
+      "planted_clue": "The rose sits exactly on the centre line. Every rehearsal cut he mimes curves around it.",
+      "choice": "He turns the cake, cuts straight through the rose and offers June first pick.",
+      "payoff": "She takes the smaller-looking slice. The ribbon hangs on. He checks beneath the other piece, finds the thick icing seam and divides that too. The ribbon drops onto two identical blue tongues.",
+      "last_spoken_line": "Even the blue bit.",
+      "last_frame": "Two matching tongues reflected in the polished cake server.",
+      "cast_ids": [
+        "milo@v1",
+        "june@v1",
+        "bea@v1"
+      ],
+      "script_prompt": "Write an original, read-aloud vertical short titled “Two slices” for one US-English narrator. Use the exact rule “Every promise ties a ribbon between the two people until it is kept.” Open on this image: A ribbon ties Bea’s oven mitt to Milo when he promises to cut June and himself equal slices. Make this personal: June wants the icing rose. Milo wants the biggest corner, and he gets to hold the knife. Plant this once before the decision: The rose sits exactly on the centre line. Every rehearsal cut he mimes curves around it. Build to this choice: He turns the cake, cuts straight through the rose and offers June first pick. Show the payoff: She takes the smaller-looking slice. The ribbon hangs on. He checks beneath the other piece, finds the thick icing seam and divides that too. The ribbon drops onto two identical blue tongues. End the narration with “Even the blue bit.” and give the image a beat in silence: Two matching tongues reflected in the polished cake server. Deliver stable line IDs, spoken text, pauses and separately marked visual action. Preserve the selected ending on revision.",
+      "production_note": "Split the rose and seam into removable pieces. Keep the ribbon on Bea and Milo."
+    },
+    {
+      "id": "R06",
+      "title": "Lost and found",
+      "rule": "Every promise ties a ribbon between the two people until it is kept.",
+      "opening_image": "A red ribbon stretches from a lost-property window to Bea’s sleeve when Milo promises to find her other mitten.",
+      "personal_stake": "Closing time is in a minute. Bea won't leave without the mitten June knitted.",
+      "planted_clue": "Each time Bea points toward the shelves, something lumpy swings inside her long coat cuff.",
+      "choice": "He stops sorting the overflowing box and asks her to point to the mitten’s exact size.",
+      "payoff": "It drops out of her pointing sleeve. The promise ribbon falls beside it. Bea quietly slips the matching mitten out of her other sleeve as well.",
+      "last_spoken_line": "Should we check your pockets?",
+      "last_frame": "Milo holds out the empty box. Bea checks both elbows.",
+      "cast_ids": [
+        "milo@v1",
+        "bea@v1"
+      ],
+      "script_prompt": "Write an original, read-aloud vertical short titled “Lost and found” for one US-English narrator. Use the exact rule “Every promise ties a ribbon between the two people until it is kept.” Open on this image: A red ribbon stretches from a lost-property window to Bea’s sleeve when Milo promises to find her other mitten. Make this personal: Closing time is in a minute. Bea won't leave without the mitten June knitted. Plant this once before the decision: Each time Bea points toward the shelves, something lumpy swings inside her long coat cuff. Build to this choice: He stops sorting the overflowing box and asks her to point to the mitten’s exact size. Show the payoff: It drops out of her pointing sleeve. The promise ribbon falls beside it. Bea quietly slips the matching mitten out of her other sleeve as well. End the narration with “Should we check your pockets?” and give the image a beat in silence: Milo holds out the empty box. Bea checks both elbows. Deliver stable line IDs, spoken text, pauses and separately marked visual action. Preserve the selected ending on revision.",
+      "production_note": "Build an oversized cuff and stage two distinct falls in the same frame."
+    },
+    {
+      "id": "R07",
+      "title": "Keep a seat",
+      "rule": "Every promise ties a ribbon between the two people until it is kept.",
+      "opening_image": "June ties a ribbon to Milo by promising him a seat at the puppet show. Every chair is taken.",
+      "personal_stake": "He is always the tall one in the back. Today he wants to see the tiny dragon’s face.",
+      "planted_clue": "From behind the stage June has a clear view of the dragon reflected in a polished kettle.",
+      "choice": "She gives him her own backstage stool, turns the kettle and takes up the puppet strings standing.",
+      "payoff": "The ribbon falls when he sits. He sees June making the dragon wink at him in the reflection and winks back.",
+      "last_spoken_line": "Best seat in the house.",
+      "last_frame": "A dragon and a boy wink at each other in the curve of a kettle.",
+      "cast_ids": [
+        "milo@v1",
+        "june@v1"
+      ],
+      "script_prompt": "Write an original, read-aloud vertical short titled “Keep a seat” for one US-English narrator. Use the exact rule “Every promise ties a ribbon between the two people until it is kept.” Open on this image: June ties a ribbon to Milo by promising him a seat at the puppet show. Every chair is taken. Make this personal: He is always the tall one in the back. Today he wants to see the tiny dragon’s face. Plant this once before the decision: From behind the stage June has a clear view of the dragon reflected in a polished kettle. Build to this choice: She gives him her own backstage stool, turns the kettle and takes up the puppet strings standing. Show the payoff: The ribbon falls when he sits. He sees June making the dragon wink at him in the reflection and winks back. End the narration with “Best seat in the house.” and give the image a beat in silence: A dragon and a boy wink at each other in the curve of a kettle. Deliver stable line IDs, spoken text, pauses and separately marked visual action. Preserve the selected ending on revision.",
+      "production_note": "Mirror the puppet in a reflective prop or render a controlled reflection plate."
+    },
+    {
+      "id": "R08",
+      "title": "The photo finish",
+      "rule": "Every promise ties a ribbon between the two people until it is kept.",
+      "opening_image": "Milo promises to be in the family photograph. A ribbon runs from his wrist to Bea in the centre of the group.",
+      "personal_stake": "He has taken every family photo for years and appears in none.",
+      "planted_clue": "The dark shop window behind Bea reflects the photographer’s whole body.",
+      "choice": "After the cheap self-timer jams twice, he turns the family toward the shop window and presses the shutter himself.",
+      "payoff": "The ribbon drops across the fresh print. June points past their reflections at an unexpected second Milo in the glass door beside them.",
+      "last_spoken_line": "Now there’s two of you.",
+      "last_frame": "June’s finger lands between Milo and his crooked twin reflection in the print.",
+      "cast_ids": [
+        "milo@v1",
+        "june@v1",
+        "bea@v1"
+      ],
+      "script_prompt": "Write an original, read-aloud vertical short titled “The photo finish” for one US-English narrator. Use the exact rule “Every promise ties a ribbon between the two people until it is kept.” Open on this image: Milo promises to be in the family photograph. A ribbon runs from his wrist to Bea in the centre of the group. Make this personal: He has taken every family photo for years and appears in none. Plant this once before the decision: The dark shop window behind Bea reflects the photographer’s whole body. Build to this choice: After the cheap self-timer jams twice, he turns the family toward the shop window and presses the shutter himself. Show the payoff: The ribbon drops across the fresh print. June points past their reflections at an unexpected second Milo in the glass door beside them. End the narration with “Now there’s two of you.” and give the image a beat in silence: June’s finger lands between Milo and his crooked twin reflection in the print. Deliver stable line IDs, spoken text, pauses and separately marked visual action. Preserve the selected ending on revision.",
+      "production_note": "Precompose the final print to control the two reflections."
+    }
+  ],
+  "ranking": [
+    "R01",
+    "R04",
+    "R02",
+    "R08",
+    "R07",
+    "R06",
+    "R05",
+    "R03"
+  ],
+  "ranking_notes": {
+    "R01": "One ribbon is easy to follow on a phone, changes from a source of embarrassment to a way home and disappears just before June chooses him again.",
+    "R04": "The wobbling moon makes June’s hidden labor legible before the cut, and its public bow pays off Milo’s private decision."
+  },
+  "selected": "R01",
+  "selection_reason": "The user’s named pilot asks for the blackout and doorstep ending. R01 also ranked first on phone legibility and emotional payoff."
+}

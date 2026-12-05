@@ -1,0 +1,5 @@
+# One more step
+
+R01 · script prompt v1
+
+Write an original, read-aloud vertical short titled “One more step” for one US-English narrator. Use the exact rule “Every promise ties a ribbon between the two people until it is kept.” Open on this image: A red loop snaps around Milo’s wrist when he promises June he’ll walk her home. June doubles back and his sleeve moves. Make this personal: Milo wants an evening at the fair without looking like somebody’s babysitter. Plant this once before the decision: Sometimes he can feel June at the other end before he can see her. Build to this choice: When the fair lights fail and June disappears in the crowd, he uncovers the wrist he’s spent the whole night hiding and follows the ribbon. Show the payoff: At their front step the ribbon slackens and slips off. June could go inside alone. She reaches back and takes the same hand that hid the ribbon. End the narration with “We were home.” and give the image a beat in silence: Two bare wrists in the doorway, joined by choice, and a red ribbon on the step. Deliver stable line IDs, spoken text, pauses and separately marked visual action. Preserve the selected ending on revision.

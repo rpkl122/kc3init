@@ -1,0 +1,194 @@
+{
+  "schema": 1,
+  "id": "smoke",
+  "title": "Two Tugs \u2014 screen test",
+  "description": "Three cuts through the fair, blackout and front step.",
+  "rule": "Every promise ties a ribbon between the two people until it is kept.",
+  "cast": {
+    "milo": {
+      "version": "milo@v1",
+      "sha256": "e0858c178a77f1a2f7245555db875d5dccfe2031c545a4a5f58e8b99fd87c55a"
+    },
+    "june": {
+      "version": "june@v1",
+      "sha256": "21b6e69cab39651055d265680c0fd5024b666dbc86eb80a7ad2a89e62ce5b370"
+    }
+  },
+  "voice": {
+    "file": "assets/voice.lock.json",
+    "sha256": "de0723dbaa7a208adb33945e9712274386b88119b7f964d0c6574378ea5db452"
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "line_id": "L01",
+      "text": "In this town, every promise ties a ribbon between two people.",
+      "pause": 0.5,
+      "set": "fair",
+      "light": "day",
+      "camera": {
+        "start": [
+          0,
+          2.7,
+          15
+        ],
+        "end": [
+          0,
+          2.9,
+          14
+        ]
+      },
+      "actors": {
+        "milo": {
+          "xy": [
+            -2.45,
+            0
+          ],
+          "yaw": 12,
+          "pose": "watch",
+          "hand": "L"
+        },
+        "june": {
+          "xy": [
+            2.45,
+            0.06
+          ],
+          "yaw": -14,
+          "pose": "pull",
+          "hand": "R"
+        }
+      },
+      "purpose": "Show attached wrists.",
+      "in": "ribbon attached at inner wrists",
+      "out": "ribbon attached at inner wrists",
+      "ribbon": {
+        "wrists": [
+          [
+            "milo",
+            "L"
+          ],
+          [
+            "june",
+            "R"
+          ]
+        ]
+      },
+      "cue": {
+        "sound": "rope",
+        "word": 0,
+        "gain": 0.18
+      }
+    },
+    {
+      "id": "s02",
+      "line_id": "L02",
+      "text": "When the fair went dark, June tugged mine twice.",
+      "pause": 0.5,
+      "set": "fair",
+      "light": "night",
+      "camera": {
+        "start": [
+          0,
+          2,
+          7
+        ],
+        "end": [
+          0,
+          2,
+          6
+        ]
+      },
+      "actors": {
+        "milo": {
+          "xy": [
+            -2.45,
+            0
+          ],
+          "yaw": 12,
+          "pose": "pull",
+          "hand": "L"
+        },
+        "june": {
+          "xy": [
+            2.45,
+            0.06
+          ],
+          "yaw": -14,
+          "pose": "pull",
+          "hand": "R"
+        }
+      },
+      "purpose": "Return the signal.",
+      "in": "ribbon attached at inner wrists",
+      "out": "ribbon attached at inner wrists",
+      "ribbon": {
+        "wrists": [
+          [
+            "milo",
+            "L"
+          ],
+          [
+            "june",
+            "R"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s03",
+      "line_id": "L03",
+      "text": "At our doorstep it fell away. She took my hand anyway.",
+      "pause": 0.5,
+      "set": "doorstep",
+      "light": "night",
+      "camera": {
+        "start": [
+          0,
+          2,
+          7
+        ],
+        "end": [
+          0,
+          2,
+          6
+        ]
+      },
+      "actors": {
+        "milo": {
+          "xy": [
+            -1.87,
+            0
+          ],
+          "yaw": 12,
+          "pose": "hold",
+          "hand": "L"
+        },
+        "june": {
+          "xy": [
+            1.87,
+            0.06
+          ],
+          "yaw": -14,
+          "pose": "hold",
+          "hand": "R"
+        }
+      },
+      "purpose": "Choose contact.",
+      "in": "ribbon attached at inner wrists",
+      "out": "ribbon on ground",
+      "ribbon": {
+        "wrists": [
+          [
+            "milo",
+            "L"
+          ],
+          [
+            "june",
+            "R"
+          ]
+        ],
+        "drop": 0.35
+      }
+    }
+  ]
+}
