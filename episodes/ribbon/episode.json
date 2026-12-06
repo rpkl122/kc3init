@@ -12,6 +12,10 @@
     "june": {
       "version": "june@v1",
       "sha256": "21b6e69cab39651055d265680c0fd5024b666dbc86eb80a7ad2a89e62ce5b370"
+    },
+    "bea": {
+      "version": "bea@v1",
+      "sha256": "691208472ef7c206c615414c16cc1ce6a053a6ad8d17b7aba85ed16b175c5da5"
     }
   },
   "voice": {
@@ -171,6 +175,18 @@
           "yaw": -14,
           "pose": "pull",
           "hand": "R"
+        },
+        "bea": {
+          "xy": [
+            4.1,
+            1.8
+          ],
+          "move": [
+            -0.5,
+            0
+          ],
+          "yaw": -65,
+          "pose": "walk"
         }
       },
       "purpose": "Establish that Milo recognizes June by touch.",
@@ -231,6 +247,18 @@
           "yaw": -14,
           "pose": "watch",
           "hand": "R"
+        },
+        "bea": {
+          "xy": [
+            4.1,
+            1.8
+          ],
+          "move": [
+            -0.5,
+            0
+          ],
+          "yaw": -65,
+          "pose": "walk"
         }
       },
       "purpose": "Cover Milo's cuff to hide the promise.",
@@ -286,6 +314,18 @@
           "yaw": -14,
           "pose": "pull",
           "hand": "R"
+        },
+        "bea": {
+          "xy": [
+            4.1,
+            1.8
+          ],
+          "move": [
+            -0.5,
+            0
+          ],
+          "yaw": -65,
+          "pose": "walk"
         }
       },
       "purpose": "Show the missed invitation.",
@@ -346,6 +386,18 @@
           "yaw": -14,
           "pose": "look",
           "hand": "R"
+        },
+        "bea": {
+          "xy": [
+            4.8,
+            -0.88
+          ],
+          "move": [
+            -4.5,
+            0
+          ],
+          "yaw": -65,
+          "pose": "walk"
         }
       },
       "purpose": "Blackout obscures June; keep the wrist readable.",
@@ -406,6 +458,18 @@
           "yaw": -14,
           "pose": "watch",
           "hand": "R"
+        },
+        "bea": {
+          "xy": [
+            4.8,
+            -0.88
+          ],
+          "move": [
+            -4.5,
+            0
+          ],
+          "yaw": -65,
+          "pose": "walk"
         }
       },
       "purpose": "A response from the missing sister.",
@@ -461,6 +525,18 @@
           "yaw": -14,
           "pose": "pull",
           "hand": "R"
+        },
+        "bea": {
+          "xy": [
+            4.8,
+            -0.88
+          ],
+          "move": [
+            -4.5,
+            0
+          ],
+          "yaw": -65,
+          "pose": "walk"
         }
       },
       "purpose": "Uncover the tether, move toward June.",
@@ -525,6 +601,18 @@
           "yaw": -14,
           "pose": "watch",
           "hand": "R"
+        },
+        "bea": {
+          "xy": [
+            4.1,
+            1.8
+          ],
+          "move": [
+            -0.5,
+            0
+          ],
+          "yaw": -65,
+          "pose": "walk"
         }
       },
       "purpose": "Choose to walk with June.",

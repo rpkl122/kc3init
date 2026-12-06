@@ -37,6 +37,7 @@ The idea request stops at the pitch sheet. An unattended production request can 
 | doctor / setup-models / audition | Tool versions, disk and asset checks / checksum-verified local models / three audition WAVs |
 | validate EP | Check the episode schema, cast bytes, voice lock, cue words and shot attachments before render |
 | preview EP | Stepped 360 × 640 voiced storyboard at 30 fps, about four sampled poses per second |
+| preview EP --profile motion | Full-motion 270 × 480 edit, every animation frame at 30 fps, for timing and performance review |
 | preview EP --profile test | Small integration test, 144 × 256, one Cycles sample |
 | benchmark EP --shots s04 s06 s12 | Same delivery-sized frames with Cycles and EEVEE, device report, wall time, optional GPU memory |
 | render EP | Every frame, 1080 × 1920 at 30 fps. Defaults to Cycles, 48 samples and OptiX |
@@ -57,3 +58,5 @@ Episode cast pins must match the registry and actual .blend bytes. Blender links
 The default local narrator is am_michael. The other setup auditions use am_fenrir and am_puck. For a new house voice, copy assets/voice.lock.json to a versioned path, choose a voice, calculate its SHA-256 and pin new episodes to it. Preserve the original lock. Pronunciation keys map exact whitespace tokens to spoken replacements. For a supplied performance, attach recording with wav and words paths relative to the episode. Use mono 24 kHz WAV plus an array of {word,start,end} in sample offsets matching the script. For synthetic takes, we expose Kokoro's own token durations during inference, so alignment follows the generated take offline. Human recordings need their own timed transcript.
 
 For a spelling fix, give the shot a caption with the same token count as text. Alternatively use caption_groups with zero-based inclusive first/last spoken word indices and replacement text. Caption edits reuse all images. Camera or pose edits invalidate the affected shot. Per-frame validation and atomic PNG writes allow restart after interruption. New deliveries become current only after a successful full decode. Keep topic drafts and unreleased media outside Git.
+
+The package command also emits an **editable ZIP** with each animated .blend, the cast libraries rebased to portable relative paths, the episode, voice lock, timing data, stems and credits. Unzip the folder before opening shots. Run python -m town portraits to compare the front, three-quarter and side views of each cast version against its checked-in neutral-light reference. For a newly authored version, inspect the art and use the --publish-new flag to create its reference.

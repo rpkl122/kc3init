@@ -20,7 +20,9 @@ def read(path):
 def save(path, value):
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
-    with tempfile.NamedTemporaryFile(mode="w", dir=path.parent, encoding="utf-8", delete=False) as tmp:
+    with tempfile.NamedTemporaryFile(
+        mode="w", dir=path.parent, encoding="utf-8", delete=False
+    ) as tmp:
         json.dump(value, tmp, ensure_ascii=False, indent=2)
         tmp.write("\n")
     os.replace(tmp.name, path)
@@ -39,8 +41,13 @@ def executable(name):
     explicit = os.environ.get("TOWN_" + name.upper())
     path = shutil.which(explicit or name)
     if not path and not explicit and name == "blender" and os.name == "nt":
-        installs = Path(os.environ.get("ProgramFiles", "C:/Program Files")) / "Blender Foundation"
-        path = next(iter(sorted(installs.glob("Blender */blender.exe"), reverse=True)), None)
+        installs = (
+            Path(os.environ.get("ProgramFiles", "C:/Program Files"))
+            / "Blender Foundation"
+        )
+        path = next(
+            iter(sorted(installs.glob("Blender */blender.exe"), reverse=True)), None
+        )
     if not path:
         raise ValueError(f"Install {name} or set TOWN_{name.upper()} to its executable")
     return str(path)
