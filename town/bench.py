@@ -7,7 +7,7 @@ import time
 
 from .common import OUT, ROOT, executable, read, save
 from .episode import load_episode
-from .film import PROFILES, timeline
+from .film import PROFILES, engine_id, timeline
 
 
 def gpu_memory():
@@ -63,7 +63,7 @@ def benchmark(arg, ids, engines, device):
                         }
                         for w in words
                     ],
-                    "engine": "CYCLES" if engine == "cycles" else "BLENDER_EEVEE_NEXT",
+                    "engine": engine_id(engine),
                     "device": device,
                     "size": [width, height],
                     "samples": samples,

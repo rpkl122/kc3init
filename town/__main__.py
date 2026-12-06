@@ -6,7 +6,7 @@ import sys
 from .common import CACHE, ROOT, executable
 from .delivery import package
 from .episode import load_episode
-from .film import latest, produce, verify, version
+from .film import engine_id, latest, produce, verify, version
 from .voice import Narrator, models
 
 
@@ -85,7 +85,7 @@ def main():
         print(package(args.episode, args.profile))
     else:
         device = args.device or ("optix" if args.profile == "final" else "cpu")
-        engine = {"eevee": "BLENDER_EEVEE_NEXT", "cycles": "CYCLES"}[args.engine]
+        engine = engine_id(args.engine)
         target = produce(args.episode, args.profile, engine, device)
         print(
             package(args.episode, args.profile, target) if args.command == "produce" else target

@@ -39,6 +39,15 @@ def version(tool):
     return subprocess.check_output([executable(tool), flag], text=True).splitlines()[0]
 
 
+def engine_id(name):
+    if name == "cycles":
+        return "CYCLES"
+    if name != "eevee":
+        raise ValueError(f"Unknown Blender engine: {name}")
+    major = int(version("blender").split()[1].split(".")[0])
+    return "BLENDER_EEVEE" if major >= 5 else "BLENDER_EEVEE_NEXT"
+
+
 def ff(args, cwd=None):
     return run([executable("ffmpeg"), "-loglevel", "error", "-y", *args], cwd=cwd)
 

@@ -6,7 +6,7 @@ Make an original vertical Roblox-style film from a premise with Codex, Blender, 
 
 Target workstation: **Ryzen 9 5950X and GeForce RTX 3070 Ti**. Narration runs on CPU. The final preset uses Cycles with OptiX. The same commands support CPU rendering. The pilot and smoke fixtures are original productions.
 
-Install Git, Python 3.12 (64-bit), Blender with Cycles and FFmpeg with ffprobe, libx264, AAC and libass/subtitles. Install an NVIDIA driver compatible with your Blender release. Blender 4.3.2 is the exercised API baseline. From PowerShell:
+Install Git, Python 3.12 (64-bit), Blender with Cycles and FFmpeg with ffprobe, libx264, AAC and libass/subtitles. Install an NVIDIA driver compatible with your Blender release. Blender 4.3.2 and 5.3.0 were exercised on Linux. The clock episode completed on 5.3.0 with Cycles; a separate EEVEE render exercised its renamed engine. From PowerShell:
 
 ~~~powershell
 git clone --branch codex/in-this-town --recurse-submodules https://github.com/rpkl122/kc3init.git
