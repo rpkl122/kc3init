@@ -12,7 +12,7 @@ try {
     Run git @("submodule", "update", "--init", "--recursive")
     Run py @("-3.12", "-m", "venv", ".venv")
     $Python = Join-Path $PSScriptRoot ".venv/Scripts/python.exe"
-    Run $Python @("-m", "pip", "install", "-r", "requirements.txt")
+    Run $Python @("-m", "pip", "install", "--only-binary=:all:", "-r", "requirements-windows.lock")
     Run $Python @("-m", "town", "setup-models")
     Run $Python @("-m", "town", "doctor")
     Run $Python @("-m", "town", "audition")

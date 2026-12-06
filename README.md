@@ -18,7 +18,7 @@ $p = ".\.venv\Scripts\python.exe"
 & $p -m town produce ribbon
 ~~~
 
-The installer resolves tools on PATH and detects a conventional Blender installation. Supply explicit executable paths with setup.ps1 -Blender / -FFmpeg / -FFprobe or set TOWN_BLENDER, TOWN_FFMPEG and TOWN_FFPROBE in your shell. Setup downloads the two locked voice files once, then runs a real three-shot render and produces three narrator auditions. Subsequent episodes can run offline. Work on an SSD with room for full PNG sequences and editable shot scenes. Run the three-frame benchmark before committing GPU time to the whole film. Peak memory reported by nvidia-smi is total GPU memory in use across the device.
+The installer resolves tools on PATH and detects a conventional Blender installation. Supply explicit executable paths with setup.ps1 -Blender / -FFmpeg / -FFprobe or set TOWN_BLENDER, TOWN_FFMPEG and TOWN_FFPROBE in your shell. Windows setup uses a wheel-only dependency lock resolved for 64-bit Python 3.12. Setup downloads the two locked voice files once, then runs a real three-shot render and produces three narrator auditions. Subsequent episodes can run offline. Work on an SSD with room for full PNG sequences and editable shot scenes. Run the three-frame benchmark before committing GPU time to the whole film. Peak memory reported by nvidia-smi is total GPU memory in use across the device.
 
 ## Start in Codex
 
