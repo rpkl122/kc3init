@@ -1,0 +1,5 @@
+.venv/
+.town/
+out/
+__pycache__/
+*.blend1

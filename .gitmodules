@@ -1,0 +1,6 @@
+[submodule "third_party/lasenu"]
+	path = third_party/lasenu
+	url = https://github.com/laSenu/roblox-in-this-town.git
+[submodule "third_party/rblx-animates"]
+	path = third_party/rblx-animates
+	url = https://github.com/Harishisonline/rblx-animates-skill.git

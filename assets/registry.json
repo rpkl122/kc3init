@@ -1,0 +1,17 @@
+{
+  "milo@v1": {
+    "file": "assets/cast/milo-v1.blend",
+    "collection": "milo",
+    "sha256": "e0858c178a77f1a2f7245555db875d5dccfe2031c545a4a5f58e8b99fd87c55a"
+  },
+  "june@v1": {
+    "file": "assets/cast/june-v1.blend",
+    "collection": "june",
+    "sha256": "21b6e69cab39651055d265680c0fd5024b666dbc86eb80a7ad2a89e62ce5b370"
+  },
+  "bea@v1": {
+    "file": "assets/cast/bea-v1.blend",
+    "collection": "bea",
+    "sha256": "691208472ef7c206c615414c16cc1ce6a053a6ad8d17b7aba85ed16b175c5da5"
+  }
+}

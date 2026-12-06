@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "id": "clock",
+  "title": "One Quiet Minute",
+  "description": "A town clock jumps ahead when somebody says “hurry.” June finds a wordless way to buy time.",
+  "rule": "The town clock jumps one minute whenever anybody says hurry.",
+  "cast": {
+    "milo": {
+      "version": "milo@v1",
+      "sha256": "e0858c178a77f1a2f7245555db875d5dccfe2031c545a4a5f58e8b99fd87c55a"
+    },
+    "june": {
+      "version": "june@v1",
+      "sha256": "21b6e69cab39651055d265680c0fd5024b666dbc86eb80a7ad2a89e62ce5b370"
+    }
+  },
+  "voice": {
+    "file": "assets/voice.lock.json",
+    "sha256": "de0723dbaa7a208adb33945e9712274386b88119b7f964d0c6574378ea5db452"
+  },
+  "shots": [
+    {
+      "id": "jump",
+      "line_id": "L01",
+      "text": "Milo said hurry. We lost a minute.",
+      "pause": 0.45,
+      "set": "street",
+      "light": "day",
+      "camera": {
+        "start": [
+          0,
+          4.5,
+          10.8
+        ],
+        "end": [
+          0,
+          4.6,
+          10.3
+        ]
+      },
+      "actors": {
+        "milo": {
+          "xy": [
+            -0.2,
+            0.1
+          ],
+          "yaw": -7,
+          "pose": "look",
+          "speaks": true
+        }
+      },
+      "purpose": "Cut from Milo saying hurry to an oversized clock skipping across the hour.",
+      "in": "Milo under the clock, reading 5:59.",
+      "out": "Milo sees the clock at 6:00.",
+      "cue": {
+        "sound": "click",
+        "word": 2,
+        "gain": 0.24
+      }
+    },
+    {
+      "id": "quiet",
+      "line_id": "L02",
+      "text": "June raised her hand. This minute stayed.",
+      "pause": 0.75,
+      "set": "street",
+      "light": "day",
+      "camera": {
+        "start": [
+          0,
+          4.2,
+          10.8
+        ],
+        "end": [
+          0,
+          4.2,
+          10.4
+        ]
+      },
+      "actors": {
+        "june": {
+          "xy": [
+            0.1,
+            0.0
+          ],
+          "yaw": 0,
+          "pose": "watch"
+        }
+      },
+      "purpose": "June signals a pause without speaking. Show the held palm and the unchanged clock together.",
+      "in": "Clock reads 6:00, June’s arm down.",
+      "out": "June holds her palm up and the clock still reads 6:00."
+    }
+  ]
+}
